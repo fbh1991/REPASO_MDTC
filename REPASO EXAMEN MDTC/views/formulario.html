@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">        <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>The legend of Zelda</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Inicio</a>
+            <a href="videojuegos.html">Videojuegos</a>
+            <a class="active" href="formulario.html">Formulario</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+        <div class="row d-none d-md-block">
+            <div id="carouselExampleIndicators" class="carousel slide">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    <img src="../images/zelda-banner.jpg" class="d-block w-100" alt="zelda banner">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="../images/zelda-totk-banner.jpg" class="d-block w-100" alt="zelda totk banner">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="../images/zelda-oot-banner.jpg" class="d-block w-100" alt="zelda oot banner">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="../images/zelda-mm-banner.jpg" class="d-block w-100" alt="zelda mm banner">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <section>
+        <h1>Solicite información sin compromiso</h1>
+        <form  name="Informacion" method="post" action="#">
+            <p class="formulario"><input type="text" placeholder="Nombre" pattern="[a-zA-Z ]{2,254}" required></p>
+            <p class="formulario"><input type="text" placeholder="Email" pattern=".+@.+\.com" required></p>
+            <p class="formulario"><input type="text" placeholder="Teléfono"  pattern=[0-9]{9} required></p>
+            <textarea cols="30" rows="10" placeholder="Solicite más información" required></textarea>
+            <input type="checkbox" name="Política privacidad" required>Política de privacidad                <input type="submit" value="Enviar">
+        </form>
+    </section>
+    <footer>
+        &copy;<b>THE LEGEND OF ZELDA</b>::Todos los derechos reservados
+        <h3>Síguenos en RRSS</h3>
+        <a href="https://es-es.facebook.com/" target="_blank"><img src="../images/logofacebook.png" alt="logo facebook"></a>
+        <a href="https://x.com/" target="_blank"><img src="../images/logotwitter.png" alt="logo twitter"></a>
+        <a href="https://about.instagram.com/es-la/brand" target="_blank"><img src="../images/logoinstagram.png" alt="logo instagram"></a>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
